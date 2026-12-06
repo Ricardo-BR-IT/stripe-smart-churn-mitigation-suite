@@ -1,0 +1,28 @@
+{
+  "slug": "stripe-smart-churn-mitigation-suite",
+  "name": "Stripe Smart Churn Mitigation Suite",
+  "platform": "stripe",
+  "niche": "Stripe App Marketplace • Subscription Management",
+  "pitch_summary": "Reduce churn by 25% through predictive analytics and automated dunning strategies, leveraging real-time billing data and Stripe's API for seamless integration.",
+  "price_display": "$149/mo",
+  "actions": [
+    "predict_churn_risk",
+    "automate_dunning_process",
+    "calculate_mrr_growth"
+  ],
+  "sample_payload": {
+    "subscription_id": "sub_123456789",
+    "customer_id": "cus_987654321",
+    "current_mrr": 5000,
+    "churn_probability": 0.15,
+    "decline_code": "card_declined",
+    "retry_attempts": 3,
+    "currency": "USD"
+  },
+  "scopes": [
+    "read_customers",
+    "read_subscriptions",
+    "write_subscriptions"
+  ],
+  "payment_url": "https://buy.stripe.com/cNicN7eEx6y62pS1ZN9N21N"
+}
